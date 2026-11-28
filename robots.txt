@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guantalin50-svg.github.io/qintian-haowu/sitemap.xml
